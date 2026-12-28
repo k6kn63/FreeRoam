@@ -121,6 +121,12 @@ Your media choices and optional settings stay under your control. You can turn o
 
 - **App Name:** FreeRoam
 - **Owner & Original UI Design:** K6kn
-- **Support Contact:** [karthikeyan6301@gmail.com](mailto:karthikeyan6301@gmail.com)
+
+<details>
+<summary>Support contact</summary>
+
+Email: [karthiknsenthai@gmail.com](mailto:karthiknsenthai@gmail.com)
+
+</details>
 
 > **Copyright © 2026 K6kn.** This credit covers original contributions only. Third-party open-source libraries, services, trademarks (including YouTube, Google, Android Auto, and KingInstaller), and media content remain the property of their respective owners.
