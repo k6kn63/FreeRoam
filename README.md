@@ -6,10 +6,10 @@
 
 Designed with a calm Liquid Glass interface in both **Light** and **Dark** themes — watch online videos, browse local media folders, manage playlists and offline downloads, and control playback effortlessly from your car screen or steering wheel.
 
-![Version](https://img.shields.io/badge/Version-v2.9-007F6F?style=for-the-badge)
+[![Latest Release](https://img.shields.io/badge/Download-FreeRoam%20v2.9-007F6F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/k6kn63/FreeRoam/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Android%2010%2B-0F172A?style=for-the-badge&logo=android&logoColor=white)
 ![Android Auto](https://img.shields.io/badge/Android%20Auto-Supported-0D9488?style=for-the-badge)
-![By](https://img.shields.io/badge/Created%20by-K6kn-334155?style=for-the-badge)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-k6kn-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k6kn)
 
 </div>
 
@@ -69,27 +69,42 @@ Designed with a calm Liquid Glass interface in both **Light** and **Dark** theme
 
 ---
 
-## 📲 How to Install (`v2.9`)
+## 📲 How to Install (`FreeRoam v2.9`)
 
 > **Requirements:** Android 10 or later (API 29+) • Android Auto compatible vehicle or head unit (for car projection).
 
-1. **Download the APK**
-   - Grab the latest `FreeRoam-v2.9-K6kn-Fix.apk` file provided by the developer / **Releases** section (when published).
-   - *(Tip: Updating over an existing FreeRoam install preserves your saved settings and downloads — do **not** uninstall first.)*
+### Step 1 — Download FreeRoam APK
+- Download **`FreeRoam-v2.9.apk`** from the **[Latest Releases](https://github.com/k6kn63/FreeRoam/releases/latest)** page.
+- *(Tip: Updating over an existing FreeRoam install keeps your settings and downloads — do **not** uninstall first.)*
 
-2. **Allow installation from your file manager**
-   - Open the downloaded `.apk` file on your Android phone.
-   - If prompted, tap **Settings** → enable **Allow from this source** → go back and tap **Install** (or **Update**).
+### Step 2 — Install with KingInstaller (Recommended for Android Auto)
+Android Auto checks app installation sources before showing third-party apps on the car screen. **KingInstaller** helps FreeRoam appear properly on Android Auto.
 
-3. **Enable Android Auto access**
-   - Open **Phone Settings → Apps → Android Auto → Additional settings** (or **Android Auto settings**).
-   - Scroll to **Version** and tap it **10 times** to unlock Developer mode.
-   - Tap the **⋮ menu → Developer settings** and turn ON **Unknown sources**.
-   - Reconnect your phone to your car — **FreeRoam** will appear in your Android Auto app drawer.
+1. Download and install **KingInstaller** from its official GitHub Releases page:
+   - **[fcaronte/KingInstaller Releases](https://github.com/fcaronte/KingInstaller/releases)**
+2. Open **KingInstaller** on your phone.
+3. Tap **Select file** and choose the downloaded **`FreeRoam-v2.9.apk`**.
+4. Tap **Install as King** (follow any *Allow from this source* prompt if asked) and finish installing **FreeRoam**.
 
-4. **First-time setup inside FreeRoam**
-   - Grant **Photos & videos / Media** access to browse your local folders.
-   - *(Optional)* Grant **Microphone** for voice search, **Notifications** for playback/download controls, and **Location** only if you turn on *Audio-only while moving*.
+### Step 3 — Enable Android Auto Unknown Sources
+1. Open **Phone Settings → Apps → Android Auto → Additional settings** (or **Android Auto settings**).
+2. Scroll to **Version** and tap it **10 times** to enable Developer mode.
+3. Tap **⋮ → Developer settings** and turn ON **Unknown sources**.
+4. Reconnect your phone to your car — **FreeRoam** will appear in your Android Auto app launcher.
+
+### Step 4 — First-Time App Permissions
+- Grant **Photos & videos / Media** access to browse your local folders.
+- *(Optional)* Grant **Microphone** for voice search, **Notifications** for playback/download controls, and **Location** only if you turn on *Audio-only while moving*.
+
+---
+
+## ☕ Support FreeRoam
+
+If **FreeRoam** makes your daily drives and road trips better, consider supporting its development! Every contribution helps fund design polish, car testing, and future updates.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20K6kn-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k6kn)
+
+👉 **[https://buymeacoffee.com/k6kn](https://buymeacoffee.com/k6kn)**
 
 ---
 
@@ -108,4 +123,4 @@ Your media choices and optional settings stay under your control. You can turn o
 - **Owner & Original UI Design:** K6kn
 - **Support Contact:** [karthikeyan6301@gmail.com](mailto:karthikeyan6301@gmail.com)
 
-> **Copyright © 2026 K6kn.** This credit covers original contributions only. Third-party open-source libraries, services, trademarks (including YouTube, Google, and Android Auto), and media content remain the property of their respective owners.
+> **Copyright © 2026 K6kn.** This credit covers original contributions only. Third-party open-source libraries, services, trademarks (including YouTube, Google, Android Auto, and KingInstaller), and media content remain the property of their respective owners.
